@@ -1,7 +1,7 @@
 
 
 module.exports = {
-  TOKEN: "",
+  TOKEN: "MTQzODg0NTgzNTI3NzUwNDUzMw.GGJeV3.WuqRucQ5vZbV7vxWO7TS1Ik5iqt8RpX0V1R060",
   language: "en",
   ownerID: ["1004206704994566164", ""], 
   mongodbUri : "",
